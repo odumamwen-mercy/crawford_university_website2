@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact page for the Crawford University website project."><title>Contact | Crawford University</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="index.html"><span class="brand-mark">C</span><span>CRAWFORD UNIVERSITY<small>KNOWLEDGE WITH GODLINESS</small></span></a>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="page-banner"><div class="container"><span class="eyebrow">We'd love to hear from you</span><h1>Contact us</h1><p>Send a message or find the university's location.</p></div></section>
+<section class="section"><div class="container contact-layout">
+  <div><span class="eyebrow">Get in touch</span><h2>Let's start a conversation</h2>
+    <p class="muted">Use the message form to make an enquiry about this website project or Crawford University.</p>
+    <div class="contact-item"><strong>Location</strong><span>Igbesa, Ogun State, Nigeria</span></div>
+    <div class="contact-item"><strong>Motto</strong><span>Knowledge with Godliness.</span></div>
+    <div class="contact-item"><strong>Established</strong><span>2005</span></div>
+    <p class="form-note">The location and background details shown here are based on the supplied assignment material. Add official phone and email details after confirming them from the university.</p>
+  </div>
+  <form id="contact-form">
+    <h2>Send a message</h2>
+    <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+    <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+    <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What is your message about?" required>
+    <label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    <button class="button" type="submit">Submit message</button>
+    <p class="form-note">Demo form: it checks your entries in the browser but does not send or store messages.</p>
+    <p id="form-status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container footer-wrap"><strong>Crawford University</strong><span>Knowledge with Godliness.</span><span>© 2026 Crawford University website project</span></div></footer>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  if (!this.reportValidity()) return;
+  document.getElementById('form-status').textContent =
+    'Thank you! Your form has been checked. Connect a form service or backend to receive messages.';
+  this.reset();
+});
+</script>
+</body></html>
